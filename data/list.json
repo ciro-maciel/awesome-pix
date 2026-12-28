@@ -81,6 +81,7 @@
             "description": "Para gerar, ler e validar o BR Code (o conteúdo do QR Code e do copia e cola) sem depender de provedor.",
             "items": [
                 { "name": "brcode", "url": "https://github.com/naomijub/brcode", "description": "Leitor de BR Code do Pix em Rust.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
+                { "name": "Capibr", "url": "https://github.com/capibr/br", "description": "Lê, valida e gera o Pix copia e cola (BR Code, com o CRC16) e a chave Pix em TypeScript, PHP, Python e Java.", "tags": ["codigo-aberto", "gratis"], "added": "2026-12-28" },
                 { "name": "emv-qrcode", "url": "https://github.com/mvallim/emv-qrcode", "description": "Gerador e leitor de QR Code no padrão EMV em Java, o padrão que o BR Code segue.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
                 { "name": "go-pix", "url": "https://github.com/fonini/go-pix", "description": "Biblioteca em Go para gerar o Pix copia e cola e o QR Code.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
                 { "name": "php_qrcode_pix", "url": "https://github.com/renatomb/php_qrcode_pix", "description": "Geração do QR Code do Pix em PHP.", "tags": ["codigo-aberto", "gratis"], "added": "2026-11-10" },
